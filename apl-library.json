@@ -1,20 +1,20 @@
 {
-  "name": "masquer",
-  "package": "masquer",
-  "version": "1.0.0",
-  "title": "مكتبة masquer — مكتبة masquer للغة APL للغة APL",
-  "description": "مكتبة masquer للغة APL. كلمات عربية للغة APL تلف حزمة masquer.",
-  "entry": "masquer_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "masquer"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "masquer"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-masquer"
+ "name": "masquer",
+ "package": "masquer",
+ "version": "1.0.0",
+ "title": "مكتبة masquer للغة APL",
+ "description": "مكتبة masquer للغة APL. كلمات عربية للغة APL تلف حزمة masquer.",
+ "entry": "masquer_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "masquer"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "masquer"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-masquer"
 }
